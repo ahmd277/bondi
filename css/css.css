@@ -1,0 +1,203 @@
+body {
+  font-family: "Roboto", sans-serif;
+}
+:root {
+  --nav-color: #19283f;
+  --white-color: white;
+  --green-color: #198754;
+  --yellow-color: #ffc400;
+  --blue-color: #33d1cc;
+  --gray-color: #eff7fa;
+  --yellow-color: #ffc400;
+  --section-color: #eff7fa;
+}
+
+/* start nav bar */
+button:hover {
+  transform: scale(0.8);
+}
+.navbar {
+  background-color: var(--nav-color);
+}
+.navbar .navbar-nav .nav-link {
+  color: var(--white-color);
+}
+.navbar .navbar-nav .nav-link:hover {
+  color: var(--green-color);
+  transform: scale(0.8);
+}
+.search {
+  width: 20px;
+  height: 20px;
+  border-top: 3px solid white;
+  border-radius: 50%;
+  animation: girar 1s linear infinite;
+}
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.navbar .navbar-toggler {
+  color: white;
+}
+/* end nav bar */
+/* startlanding */
+.landing {
+  background-color: var(--nav-color);
+  height: calc(100vh - 72px);
+}
+/* end landing */
+/* start features */
+.main-title::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 2px;
+  background-color: var(--green-color);
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+/* start features */
+.icon-holder {
+  height: 200px;
+}
+.icon-holder svg {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.number {
+  font-size: 12rem;
+  color: var(--gray-color);
+  bottom: 0;
+}
+.icon {
+  font-size: 5rem;
+  color: var(--blue-color);
+  bottom: 0;
+}
+.feat h3 {
+  color: var(--yellow-color);
+}
+/* end features */
+
+/*  start section */
+
+.section {
+  background-color: var(--section-color);
+}
+.section ul .active {
+  background-color: red;
+  color: var(--yellow-color);
+}
+.section ul li {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+.section ul li:not(.active):hover {
+  color: red;
+}
+.box {
+  padding: 5px;
+  margin: 5px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.box::before {
+  content: "application";
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  position: absolute;
+  background-color: rgba(48, 114, 212, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  transition: 0.3s;
+  transform: translateX(calc(-100% - 5px));
+}
+.box:hover::before {
+  transform: translateX(0);
+}
+
+/* end section */
+/* start stuff */
+.stuff .desc {
+  max-width: 500px;
+}
+/* end stuff */
+/* start teem */
+.team {
+  background-color: var(--section-color);
+}
+.team .container {
+}
+.teamtext h1 {
+  color: var(--yellow-color);
+}
+.row .blq {
+  background-color: var(--blue-color);
+  padding: 5px;
+}
+/* end team */
+/* start tech */
+/* end tech */
+/* start project */
+.project {
+  background-color: var(--nav-color);
+  height: 300px;
+}
+/* end project */
+/* start blog */
+
+.blog .text::after {
+  content: "";
+  width: 120px;
+  height: 2px;
+  background-color: var(--green-color);
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  position: absolute;
+}
+/* end blog */
+/* start subcribe */
+.subcribe {
+  background-color: var(--yellow-color);
+}
+.subcribe input {
+  border: none;
+  border-bottom: 2px solid white;
+}
+.subcribe input:focus {
+  outline: none;
+}
+.subcribe input::placeholder {
+  color: white;
+}
+/* end .subcribe */
+/* start footer */
+.footer {
+  background-color: var(--nav-color);
+}
+.sp1 {
+  color: var(--blue-color);
+}
+.sp2 {
+  color: var(--yellow-color);
+}
+.footer .acc {
+  padding: 10px;
+  border-radius: 20px;
+  color: black;
+  background-color: white;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.footer ul {
+  list-style: none;
+}
+/* end footer */
